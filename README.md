@@ -11,4 +11,16 @@
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/VkSangamithra/leetcodeproblems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0014-longest-common-prefix) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
