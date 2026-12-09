@@ -19,8 +19,13 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0014-longest-common-prefix) |
+| [0344-reverse-string](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0344-reverse-string) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0014-longest-common-prefix) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
