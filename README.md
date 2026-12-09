@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0014-longest-common-prefix) |
+| [0242-valid-anagram](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0344-reverse-string) |
 ## Trie
 |  |
@@ -28,4 +29,12 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0344-reverse-string) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/VkSangamithra/leetcodeproblems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
